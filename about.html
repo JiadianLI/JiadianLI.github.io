@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="x-dns-prefetch-control" content="off">
+    <meta name="description" content="Jiadian Li on Guilin, calligraphy, music, and esports.">
+    <title>About Me — Jiadian LI</title>
+    <link rel="stylesheet" href="assets/fonts/fonts.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="about.css">
+  </head>
+  <body class="about-page">
+    <header class="site-header">
+      <nav class="nav-shell" aria-label="Main navigation">
+        <a class="wordmark" href="index.html" aria-label="Jiadian Li — Home">
+          <span class="wordmark-mark">Eric</span>
+          <span class="wordmark-text">Jiadian LI</span>
+        </a>
+        <div class="nav-links">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="research.html">Research</a>
+          <a class="nav-link" href="resources.html">Code &amp; Data</a>
+          <a class="nav-link active" aria-current="page" href="about.html">About Me</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="about-main" aria-labelledby="about-title">
+  <div class="wrap about-wrap">
+    <h1 id="about-title">About Me</h1>
+    <div class="about-composition">
+      <figure class="about-artwork">
+        <img
+          src="assets/about/solitary-beauty-peak.jpg"
+          width="1000"
+          height="621"
+          alt="Qi Baishi’s ink landscape of a sheer peak rising from mist, with small buildings at its foot and summit."
+        />
+        <figcaption><cite>Solitary Beauty Peak in Guilin</cite>, by Qi Baishi (1910)</figcaption>
+      </figure>
+      <div class="about-biography">
+        <div class="about-copy">
+          <p>I was born in Guilin, a tourist city widely known for its exquisite and epic karst landforms.</p>
+          <p>Outside my academic work, I am particularly interested in calligraphy, music, and esports.</p>
+        </div>
+        <section class="about-map" aria-label="World locator map and interactive map of Guilin">
+          <div class="about-map-window" id="guilin-map">
+            <img class="about-locator" src="assets/about/guilin-locator.svg" width="400" height="214"
+                 alt="A Pacific-centered world map marks Guilin, Hong Kong, Beijing, and Evanston, Illinois.">
+            <button class="about-map-toggle" type="button" aria-controls="guilin-map"
+                    aria-label="Explore Guilin in Google Maps" aria-expanded="false" hidden></button>
+            <span class="about-map-status" role="status"></span>
+          </div>
+          <template id="guilin-google-map">
+            <iframe title="Interactive Google Map of Guilin, Guangxi, China"
+                    src="https://maps.google.com/maps?q=Guilin%2C%20Guangxi%2C%20China&amp;ll=25.28%2C110.28&amp;z=11&amp;hl=en&amp;output=embed"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </template>
+        </section>
+      </div>
+    </div>
+  </div>
+</main>
+
+    <footer>
+      <div class="wrap footer-inner">
+        <p>© <span id="year"></span> Jiadian LI</p>
+        <a href="index.html">Back home <span aria-hidden="true">→</span></a>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+    <script src="about-map.js"></script>
+  </body>
+</html>

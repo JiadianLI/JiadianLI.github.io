@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Academic templates and village-level land Gini figures for Taiwan.">
+    <title>Code &amp; Data — Jiadian LI</title>
+    <link rel="stylesheet" href="assets/fonts/fonts.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="resources.css">
+  </head>
+  <body class="resources-page">
+    <header class="site-header">
+      <nav class="nav-shell" aria-label="Main navigation">
+        <a class="wordmark" href="index.html" aria-label="Jiadian Li — Home">
+          <span class="wordmark-mark">Eric</span>
+          <span class="wordmark-text">Jiadian LI</span>
+        </a>
+        <div class="nav-links">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="research.html">Research</a>
+          <a class="nav-link active" aria-current="page" href="resources.html">Code &amp; Data</a>
+          <a class="nav-link" href="about.html">About Me</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main" class="rd-page">
+  <header class="rd-hero">
+    <img class="rd-wall-photo" src="assets/resources/wall-panorama.jpg" width="2240" height="775" alt="A gold circle encloses the character 界 on a vermilion wall beneath a tiled roof.">
+    <h1 class="rd-hero-title" aria-label="Code &amp; Data"><span class="rd-word" aria-hidden="true"><span>Code</span></span><span class="rd-word" aria-hidden="true"><span>Data</span></span></h1>
+  </header>
+  <div class="rd-sections">
+    <section class="rd-section" aria-labelledby="rd-resources-label">
+      <h2 id="rd-resources-label" class="rd-section-title">Code</h2>
+      <article class="rd-stone rd-template" aria-labelledby="rd-template-title">
+        <div class="rd-face">
+          <h3 id="rd-template-title" class="rd-stone-title">Academic Template</h3>
+          <p class="rd-note rd-template-intro">I created these templates to document my standard operating process (SOP) for working with an AI assistant during preparation, writing, submission, and revision.</p>
+          <ul class="rd-links">
+            <li><a href="https://github.com/JiadianLI/Manuscript-Latex-Template">Manuscripts</a></li>
+            <li><a href="https://github.com/JiadianLI/Presentation-Beamer-Template">Presentation</a></li>
+          </ul>
+          <p class="rd-note">Both templates are based on TEX.</p>
+        </div>
+      </article>
+    </section>
+    <section class="rd-section" aria-labelledby="rd-data-label">
+      <h2 id="rd-data-label" class="rd-section-title">Data</h2>
+      <article class="rd-stone rd-data" aria-labelledby="rd-gini-title">
+        <div class="rd-face">
+          <div class="rd-data-copy">
+            <h3 id="rd-gini-title" class="rd-stone-title">Taiwan <span class="rd-compound">Village-Level</span> Land Gini Coefficient</h3>
+            <p class="rd-note">I used archival records from Japanese government surveys of agricultural land to estimate lower bounds on village-level land inequality in Taiwan in 1921 and 1932.</p>
+            <p class="rd-note">For details, see <a href="research.html#contagion-concentration-commercialization"><cite>“Contagion, Concentration, and Commer&shy;cial&shy;ization”</cite></a> on the <a href="research.html#contagion-concentration-commercialization">Research page</a>. The data are available upon request by <a href="mailto:eric.jiadianli@gmail.com">email</a>.</p>
+          </div>
+          <figure class="rd-figures" aria-label="Village-level land inequality in Taiwan, 1921 and 1932">
+            <a class="rd-density" href="assets/resources/gini-density.png" aria-label="View the 1921 and 1932 density curves at full resolution"><img src="assets/resources/gini-density.png" width="2600" height="2167" alt="Kernel density curves for the 1921 and 1932 land Gini coefficients."></a>
+            <a class="rd-scatter" href="assets/resources/gini-scatter.png" aria-label="View the village scatter plot at full resolution"><img src="assets/resources/gini-scatter.png" width="2600" height="2167" alt="Scatter plot of 1921 and 1932 village Gini coefficients, with a linear fit."></a>
+            <a class="rd-map" href="assets/resources/gini-map.png" aria-label="View the 1932 Taiwan map at full resolution"><img src="assets/resources/gini-map.png" width="4200" height="5400" alt="Map of Taiwan showing village-level land Gini coefficients in 1932."></a>
+          </figure>
+        </div>
+      </article>
+    </section>
+  </div>
+</main>
+
+    <footer>
+      <div class="wrap footer-inner">
+        <p>© <span id="year"></span> Jiadian LI</p>
+        <a href="index.html">Back home <span aria-hidden="true">→</span></a>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Curriculum vitae, working papers, and research in progress by Jiadian Li."
+    />
+    <title>Research — Jiadian LI</title>
+    <link rel="stylesheet" href="assets/fonts/fonts.css" />
+    <link rel="stylesheet" href="styles.css" />
+
+    <style>
+      /* Research page only: remove the left index and use the full content width. */
+      .research-layout {
+        display: block;
+        padding-block: 62px 96px;
+      }
+
+      .research-content {
+        width: 100%;
+      }
+
+      .research-section {
+        display: block;
+        width: 100%;
+        padding: 0 0 54px;
+      }
+
+      .research-section + .research-section {
+        padding-top: 46px;
+      }
+
+      .research-section h3 {
+        width: 100%;
+        margin: 0 0 18px;
+      }
+
+      /* Tighter paper cards. */
+      .paper {
+        margin-top: 14px;
+        padding: 20px 28px 21px;
+      }
+
+      .paper + .paper {
+        margin-top: 14px;
+      }
+
+      .paper[id] {
+        scroll-margin-top: 96px;
+      }
+
+      .paper h4 {
+        margin: 0;
+        line-height: 1.45;
+      }
+
+      .paper-meta {
+        margin: 6px 0 0;
+      }
+
+      @media (max-width: 760px) {
+        .research-layout {
+          padding-block: 42px 72px;
+        }
+
+        .research-section {
+          padding-bottom: 44px;
+        }
+
+        .research-section + .research-section {
+          padding-top: 40px;
+        }
+
+        .paper {
+          padding: 18px 20px 19px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav-shell" aria-label="Main navigation">
+        <a class="wordmark" href="index.html" aria-label="Jiadian Li — Home">
+          <span class="wordmark-mark">Eric</span>
+          <span class="wordmark-text">Jiadian LI</span>
+        </a>
+        <div class="nav-links">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link active" aria-current="page" href="research.html">Research</a>
+          <a class="nav-link" href="resources.html">Code &amp; Data</a>
+          <a class="nav-link" href="about.html">About Me</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+
+      <section class="hero" aria-label="Research background image">
+        <img
+          src="assets/background2.jpg"
+          alt="Research background image"
+        />
+        <div class="hero-shade" aria-hidden="true"></div>
+
+        <div class="hero-center-title" aria-hidden="true">
+          <span>Research</span>
+        </div>
+      </section>
+
+      <div class="research-layout wrap">
+        <div class="research-content">
+          <section class="research-section" id="working-papers">
+            <div>
+              <h3>Working Paper</h3>
+
+
+              <article class="paper">
+                <h4>Professor Exposure and Elite Military Mobilization: Evidence from WWII China</h4>
+                <p class="paper-meta">with Xianqiang ZOU</p>
+              </article>
+
+              <article class="paper" id="contagion-concentration-commercialization">
+                <h4>Contagion, Concentration, and Commercialization: Sanitary-Induced Market and Land Distribution in Colonial Taiwan</h4>
+                <p class="paper-meta">(Resubmitted after Major Revision)</p>
+              </article>
+
+
+            </div>
+          </section>
+
+          <section class="research-section" id="work-in-progress">
+            <div>
+              <h3>Selected Work in Progress</h3>
+
+
+              <article class="paper compact-paper">
+                <h4>Booking Ideology: State-Controlled Bookstores and the Political Recruitment in Communist China</h4>
+                <p class="paper-meta"></p>
+              </article>
+
+
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="wrap footer-inner">
+        <p>© <span id="year"></span> Jiadian LI</p>
+        <a href="index.html">Back home <span aria-hidden="true">→</span></a>
+      </div>
+    </footer>
+
+    <script>
+      document.querySelectorAll("#year").forEach((element) => {
+        element.textContent = new Date().getFullYear();
+      });
+    </script>
+  </body>
+</html>

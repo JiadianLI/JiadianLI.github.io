@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="The personal academic website of Jiadian Li."
+    />
+    <title>Jiadian LI (李伽典)</title>
+    <link rel="stylesheet" href="assets/fonts/fonts.css" />
+    <link rel="stylesheet" href="styles.css" />
+
+    <!--
+      Background-story popover overrides.
+      These styles intentionally live in this HTML file so you only need to replace index.html.
+    -->
+    <style>
+      .hero {
+        overflow: visible;
+      }
+
+      .background-story[hidden] {
+        display: none !important;
+      }
+
+      .background-story {
+        position: absolute;
+        z-index: 40;
+        right: max(24px, calc((100vw - 1120px) / 2));
+        bottom: 72px;
+        width: min(560px, calc(100% - 48px));
+        padding: 0;
+        background: transparent;
+        backdrop-filter: none;
+      }
+
+      .background-story::after {
+        position: absolute;
+        right: 28px;
+        bottom: -10px;
+        width: 18px;
+        height: 18px;
+        border-right: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+        background: var(--paper);
+        content: "";
+        transform: rotate(45deg);
+      }
+
+      .background-story-panel {
+        position: relative;
+        width: 100%;
+        max-height: min(58vh, 500px);
+        overflow: auto;
+        padding: 28px 32px 30px;
+        border: 1px solid var(--line);
+        background: var(--paper);
+        box-shadow: 0 20px 55px rgb(15 10 7 / 30%);
+        animation: backgroundStoryPop 160ms cubic-bezier(0.2, 0.85, 0.35, 1) both;
+        transform-origin: bottom right;
+      }
+
+      .background-story-panel h2 {
+        margin: 0 44px 18px 0;
+        font-size: clamp(1.2rem, 2.4vw, 1.75rem);
+      }
+
+      .background-story-panel p {
+        margin: 0;
+        color: #53483e;
+        font-size: 0.92rem;
+        line-height: 1.7;
+      }
+
+      .background-story-panel p + p {
+        margin-top: 0.9em;
+      }
+
+      .background-story-close {
+        top: 10px;
+        right: 12px;
+      }
+
+      @keyframes backgroundStoryPop {
+        from {
+          opacity: 0;
+          transform: translateY(18px) scale(0.985);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0) scale(1);
+        }
+      }
+
+
+@media (max-width: 920px) {
+  .background-story {
+    position: fixed;
+    z-index: 60;
+
+    /* Desktop header = 78px, plus 8px breathing room */
+    top: 86px;
+    right: clamp(12px, 3vw, 24px);
+    bottom: auto;
+    left: clamp(12px, 3vw, 24px);
+
+    width: auto;
+  }
+
+  /* The little pointer is only useful when the panel is
+     physically attached to the button */
+  .background-story::after {
+    display: none;
+  }
+
+  .background-story-panel {
+    max-height: calc(100dvh - 98px);
+    overflow: auto;
+
+    padding: clamp(18px, 3vw, 24px);
+
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .background-story-panel h2 {
+    margin: 0 40px clamp(12px, 2vw, 18px) 0;
+
+    font-size: clamp(1.05rem, 3.2vw, 1.45rem);
+    line-height: 1.22;
+  }
+
+  .background-story-panel p {
+    font-size: clamp(0.80rem, 2.1vw, 0.92rem);
+    line-height: 1.58;
+  }
+}
+
+
+/* Phone */
+@media (max-width: 760px) {
+  .background-story {
+    /* Mobile header = 68px, plus 8px spacing */
+    top: 76px;
+    right: 12px;
+    left: 12px;
+  }
+
+  .background-story-panel {
+    max-height: calc(100dvh - 88px);
+    padding: clamp(15px, 4vw, 20px);
+  }
+
+  .background-story-panel h2 {
+    margin-right: 36px;
+    margin-bottom: clamp(10px, 3vw, 15px);
+
+    font-size: clamp(1rem, 4.8vw, 1.3rem);
+  }
+
+  .background-story-panel p {
+    font-size: clamp(0.76rem, 3.15vw, 0.88rem);
+    line-height: 1.52;
+  }
+
+  .background-story-panel p + p {
+    margin-top: 0.78em;
+  }
+
+  .background-story-close {
+    top: 6px;
+    right: 8px;
+  }
+}
+
+
+/* Very short phone / landscape mode */
+@media (max-width: 920px) and (max-height: 620px) {
+  .background-story {
+    top: 72px;
+  }
+
+  .background-story-panel {
+    max-height: calc(100dvh - 80px);
+    padding: 13px 16px 15px;
+  }
+
+  .background-story-panel h2 {
+    margin-bottom: 10px;
+    font-size: clamp(0.95rem, 4vw, 1.15rem);
+  }
+
+  .background-story-panel p {
+    font-size: clamp(0.72rem, 2.8vw, 0.82rem);
+    line-height: 1.45;
+  }
+
+  .background-story-panel p + p {
+    margin-top: 0.65em;
+  }
+}
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav-shell" aria-label="Main navigation">
+        <a class="wordmark" href="index.html" aria-label="Jiadian Li — Home">
+          <span class="wordmark-mark">Eric</span>
+          <span class="wordmark-text">Jiadian LI</span>
+        </a>
+        <div class="nav-links">
+          <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+          <a class="nav-link" href="research.html">Research</a>
+          <a class="nav-link" href="resources.html">Code &amp; Data</a>
+          <a class="nav-link" href="about.html">About Me</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-label="Historical documents">
+        <img
+          src="assets/background.jpg"
+          alt="Historical Chinese newspapers and documents displayed under warm museum lighting"
+        />
+        <div class="hero-shade" aria-hidden="true"></div>
+
+        <div class="hero-center-title" aria-hidden="true">
+          <span>Welcome</span>
+        </div>
+
+        <button
+          class="background-story-button"
+          id="background-story-button"
+          type="button"
+          aria-controls="background-story"
+          aria-expanded="false"
+        >
+          View the background of this picture
+        </button>
+
+
+        <div
+          class="background-story"
+          id="background-story"
+          role="dialog"
+          aria-labelledby="background-story-title"
+          hidden
+        >
+          <div class="background-story-panel">
+            <button class="background-story-close" type="button" aria-label="Close">×</button>
+            <h2 id="background-story-title">History</h2>
+
+            <p>
+              The photograph above was taken by classmates I greatly admire during our visit to a museum in Dalian, China.
+            </p>
+            <p>
+              Between 1820 and 1945, the region now known as Dalian experienced Qing Empire, a brief British military invasion, Japanese massacre during the First Sino-Japanese War, Russian concession, and, after the Russo-Japanese War, four decades of Japanese colonization.
+            </p>
+            <p>
+              Even after 80 years under CCP governance, illicit advertisements in some of Dalian's less conspicuous corners have been observed soliciting prostitutes with the curious qualification: “Japanese speakers preferred.”
+            </p>
+
+          </div>
+        </div>
+      </section>
+
+      <section class="introduction wrap">
+        <div class="portrait-frame">
+
+          <img class="portrait" src="assets/portrait.jpg" alt="Portrait of Jiadian Li" />
+        </div>
+
+        <article class="welcome">
+          <h2>Jiadian LI <span lang="zh-Hans">(李伽典)</span></h2>
+
+
+          <p>
+            My research interests lie in <b style="-webkit-text-stroke: 0.5px black;">applied microeconometrics</b> and its interplay with <b style="-webkit-text-stroke: 0.5px black;">political economy</b> and <b style="-webkit-text-stroke: 0.5px black;">economic history</b>. I also explore how cultural factors, such as ideology and linguistics, interact with above contexts.
+          </p>
+          <p>
+            My recent work uses Japanese authorities' responses to infectious mortality in colonial Taiwan as a quasi-experiment to investigate relevant institutional consequences.
+          </p>
+          <p>
+          I am currently a joint Master's student at both
+  <a href="https://www.northwestern.edu/" target="_blank" rel="noopener noreferrer"><u>Northwestern University</u></a>
+          and
+  <a href="https://www.cuhk.edu.hk/" target="_blank" rel="noopener noreferrer"><u>the Chinese University of Hong Kong</u></a>.
+          Prior to this, I completed my undergraduate studies in labor economics at
+  <a href="https://www.ruc.edu.cn/" target="_blank" rel="noopener noreferrer"><u>Renmin University of China</u></a>
+          (with best thesis award).
+          </p>
+
+
+
+
+          <div class="contact-line">
+            <span class="contact-label">Contact</span>
+
+            <a href="mailto:eric.jiadianli@gmail.com">eric.jiadianli@gmail.com</a>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap footer-inner">
+        <p>© <span id="year"></span> Jiadian LI</p>
+        <a href="research.html">View research <span aria-hidden="true">→</span></a>
+      </div>
+    </footer>
+
+
+    <script>
+      document.querySelectorAll("#year").forEach((element) => {
+        element.textContent = new Date().getFullYear();
+      });
+
+      const storyButton = document.getElementById("background-story-button");
+      const story = document.getElementById("background-story");
+      const storyClose = story?.querySelector(".background-story-close");
+
+      const openStory = () => {
+        if (!story || !storyButton) return;
+        story.hidden = false;
+        storyButton.setAttribute("aria-expanded", "true");
+      };
+
+      const closeStory = () => {
+        if (!story || !storyButton) return;
+        story.hidden = true;
+        storyButton.setAttribute("aria-expanded", "false");
+        storyButton.focus();
+      };
+
+      storyButton?.addEventListener("click", (event) => {
+        event.stopPropagation();
+        if (story.hidden) {
+          openStory();
+        } else {
+          closeStory();
+        }
+      });
+
+      storyClose?.addEventListener("click", (event) => {
+        event.stopPropagation();
+        closeStory();
+      });
+
+      story?.addEventListener("click", (event) => {
+        event.stopPropagation();
+      });
+
+      document.addEventListener("click", () => {
+        if (story && !story.hidden) closeStory();
+      });
+
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && story && !story.hidden) {
+          closeStory();
+        }
+      });
+    </script>
+  </body>
+</html>
